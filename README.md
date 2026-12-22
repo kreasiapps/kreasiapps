@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Kreasi Apps — terminal musik" width="100%"/>
+<img src="assets/hero.svg?v=2" alt="Kreasi Apps — terminal musik" width="100%"/>
 
-<img src="assets/ticker.svg" alt="Daftar aplikasi Kreasi Apps" width="100%"/>
+<img src="assets/ticker.svg?v=2" alt="Daftar aplikasi Kreasi Apps" width="100%"/>
 
 [![Website](https://img.shields.io/badge/KREASIAPPS.GITHUB.IO-ONLINE-3ddc84?style=flat-square&labelColor=0a0a12)](https://kreasiapps.github.io/)
 [![Followers](https://img.shields.io/github/followers/kreasiapps?label=FOLLOWERS&style=flat-square&color=ff8a3d&labelColor=0a0a12&logo=github)](https://github.com/kreasiapps?tab=followers)
@@ -13,7 +13,7 @@
 
 ### `> whoami`
 
-<img src="assets/whoami.svg" alt="whoami — Budijoi, pembuat Kreasi Apps" width="100%"/>
+<img src="assets/whoami.svg?v=2" alt="whoami — Budijoi, pembuat Kreasi Apps" width="100%"/>
 
 Halo! Saya **Budijoi**, pembuat **Kreasi Apps** — kumpulan alat web kecil untuk membuat lagu: dari baris lirik pertama, prompt style, narasi, visual karaoke, mastering, sampai video jadi. Kebanyakan gratis, jalan langsung di browser, tanpa daftar.
 

@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="58" viewBox="0 0 1200 58" role="img" aria-label="Kreasi Apps ticker">
 <title>Kreasi Apps ticker</title>
-<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace} .mut{fill:#9a97ad} .cream{fill:#f5e6c8} .or{fill:#ff8a3d} .gr{fill:#3ddc84} .cy{fill:#57c7ff}</style>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace} .or{fill:#ff8a3d}</style>
 <rect width="1200" height="58" rx="12" fill="#12121e"/><rect x="1" y="1" width="1198" height="56" rx="11" fill="none" stroke="#2a2a3d"/>
 <defs><clipPath id="c"><rect x="14" y="4" width="1172" height="50" rx="10"/></clipPath></defs>
-<g clip-path="url(#c)"><g font-size="20" font-weight="bold" letter-spacing="1">
-<text x="20" y="37" class="or">LIRIKKREASI * LIRIKCOVER 354 ARTISTS * NARASIKREASI * VISUALKREASI * AUDIOMASTER * SUNO RADIO * KREASI STUDIO * DAPURKREASI * TVRADIOID * MYDEVICELINUX * </text><text x="1720" y="37" class="or">LIRIKKREASI * LIRIKCOVER 354 ARTISTS * NARASIKREASI * VISUALKREASI * AUDIOMASTER * SUNO RADIO * KREASI STUDIO * DAPURKREASI * TVRADIOID * MYDEVICELINUX * </text>
-<animateTransform attributeName="transform" type="translate" from="0 0" to="-1700 0" dur="28s" repeatCount="indefinite"/>
+<g clip-path="url(#c)"><g font-size="19" font-weight="bold">
+<text x="24.0" y="37" class="or">LIRIKKREASI * </text><text x="185.7" y="37" class="or">LIRIKCOVER 354 ARTISTS * </text><text x="474.5" y="37" class="or">NARASIKREASI * </text><text x="647.7" y="37" class="or">VISUALKREASI * </text><text x="821.0" y="37" class="or">AUDIOMASTER * </text><text x="982.7" y="37" class="or">SUNO RADIO * </text><text x="1132.8" y="37" class="or">KREASI STUDIO * </text><text x="1317.6" y="37" class="or">DAPURKREASI * </text><text x="1479.3" y="37" class="or">TVRADIOID * </text><text x="1617.9" y="37" class="or">MYDEVICELINUX * </text><text x="1802.7" y="37" class="or">LIRIKKREASI * </text><text x="1964.4" y="37" class="or">LIRIKCOVER 354 ARTISTS * </text><text x="2253.2" y="37" class="or">NARASIKREASI * </text><text x="2426.4" y="37" class="or">VISUALKREASI * </text><text x="2599.7" y="37" class="or">AUDIOMASTER * </text><text x="2761.3" y="37" class="or">SUNO RADIO * </text><text x="2911.5" y="37" class="or">KREASI STUDIO * </text><text x="3096.3" y="37" class="or">DAPURKREASI * </text><text x="3258.0" y="37" class="or">TVRADIOID * </text><text x="3396.6" y="37" class="or">MYDEVICELINUX * </text>
+<animateTransform attributeName="transform" type="translate" from="0 0" to="-1778.7 0" dur="34s" repeatCount="indefinite"/>
 </g></g>
 </svg>

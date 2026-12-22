@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Kreasi Apps list panel">
+<title>Kreasi Apps list panel</title>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace} .mut{fill:#9a97ad} .cream{fill:#f5e6c8} .or{fill:#ff8a3d} .gr{fill:#3ddc84} .cy{fill:#57c7ff}</style>
+<rect width="1200" height="380" rx="18" fill="#0a0a12"/>
+<rect x="1" y="1" width="1198" height="378" rx="17" fill="none" stroke="#2a2a3d" stroke-width="2"/>
+<circle cx="34" cy="30" r="8" fill="#ff5f57"/><circle cx="60" cy="30" r="8" fill="#febc2e"/><circle cx="86" cy="30" r="8" fill="#28c840"/>
+<text x="600" y="36" text-anchor="middle" font-size="17" class="mut">budijoi@kreasiapps: ~/music-tools</text>
+<line x1="0" y1="54" x2="1200" y2="54" stroke="#2a2a3d" stroke-width="2"/>
+<text x="56" y="94" font-size="21"><tspan class="gr">$</tspan><tspan class="cream"> ls ~/kreasi-apps --sort=fun</tspan></text>
+<text x="56" y="132" font-size="23"><tspan class="or">&gt;</tspan><tspan class="cream" font-weight="bold"> LirikKreasi</tspan></text><text x="86" y="162" font-size="18" class="mut">lyric generator</text><text x="626" y="132" font-size="23"><tspan class="or">&gt;</tspan><tspan class="cream" font-weight="bold"> LirikCover</tspan></text><text x="656" y="162" font-size="18" class="mut">354 artist style prompts</text><text x="56" y="204" font-size="23"><tspan class="or">&gt;</tspan><tspan class="cream" font-weight="bold"> DapurKreasi</tspan></text><text x="86" y="234" font-size="18" class="mut">lyric -&gt; song -&gt; MP4 wizard</text><text x="626" y="204" font-size="23"><tspan class="or">&gt;</tspan><tspan class="cream" font-weight="bold"> AudioMaster</tspan></text><text x="656" y="234" font-size="18" class="mut">browser mastering</text><text x="56" y="276" font-size="23"><tspan class="or">&gt;</tspan><tspan class="cream" font-weight="bold"> SUNO Radio</tspan></text><text x="86" y="306" font-size="18" class="mut">live radio player</text><text x="626" y="276" font-size="23"><tspan class="or">&gt;</tspan><tspan class="cream" font-weight="bold"> TVRadioID</tspan></text><text x="656" y="306" font-size="18" class="mut">TV &amp; radio directory</text>
+<text x="56" y="356" font-size="18" class="mut">+ NarasiKreasi · VisualKreasi · Kreasi Studio · YouTube Keluarga · MyDeviceLinux · StreamKreasi</text>
+</svg>
